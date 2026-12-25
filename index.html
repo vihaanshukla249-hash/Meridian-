@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1420">
+<meta name="description" content="Private Mac status notifications from Meridian Siri.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>Siri Connect</title>
+<script src="app.js" defer></script>
+</head>
+<body>
+<main class="shell">
+  <header class="mast">
+    <div class="brand"><img src="icon-192.png" width="45" height="45" alt=""><div><span>MERIDIAN</span><h1>Siri Connect</h1></div></div>
+    <span class="pill" id="permission">Checking…</span>
+  </header>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">YOUR MAC</div>
+      <h2 id="macState">Awaiting first update</h2>
+      <p id="lastTime">Once paired, your Mac can send its battery, storage and uptime here.</p>
+    </div>
+    <div class="orb" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  </section>
+  <section class="metrics" aria-label="Latest received Mac status">
+    <article><p>Battery</p><strong id="battery">—</strong></article>
+    <article><p>Free storage</p><strong id="storage">—</strong></article>
+    <article><p>Uptime</p><strong id="uptime">—</strong></article>
+  </section>
+  <section class="card" id="pairCard">
+    <h2>Pair your iPhone</h2>
+    <p id="installGuide">Open this page in Safari, tap Share → Add to Home Screen, then open Siri Connect from your Home Screen.</p>
+    <label for="publicKey">Public pairing key from Meridian on your Mac</label>
+    <input id="publicKey" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Paste public key">
+    <button class="primary" id="subscribe" disabled>Enable notifications</button>
+    <p class="feedback" id="feedback" role="status" aria-live="polite">Checking web push support…</p>
+    <div id="export" hidden>
+      <p>Subscription created. Share the private pairing file directly with your own Mac, then import it in Meridian → Connections.</p>
+      <div class="actions"><button id="share">Share pairing file</button><button id="download">Save pairing file</button></div>
+      <button class="quiet" id="copy">Copy pairing data</button>
+      <small>Don't upload the pairing file or copied data to GitHub, a public page, or chat. It belongs only on your Mac.</small>
+    </div>
+    <button class="quiet" id="disable" hidden>Disable notifications on this device</button>
+  </section>
+  <section class="card privacy">
+    <h2>Privacy</h2>
+    <p>This page contains no private Mac credentials. Your Mac stores the delivery keys and sends encrypted status updates through the push service. There's no remote Mac control. Latest received status is stored on this device only.</p>
+    <button class="quiet" id="clear">Clear displayed status</button>
+  </section>
+  <footer>Meridian · Siri Connect</footer>
+</main>
+</body>
+</html>

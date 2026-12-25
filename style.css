@@ -1,0 +1,32 @@
+:root{color-scheme:dark;--ink:#0b1420;--panel:#142231;--line:#ffffff15;--muted:#a5b4c3;--mint:#a1e8d2;--gold:#ebcc95}
+*{box-sizing:border-box}
+html{background:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f3f5f8}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 80% 7%,#28434b 0%,#172535 32%,#0b1420 72%)}
+.shell{max-width:480px;margin:auto;padding:calc(21px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom))}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}.brand img{border-radius:12px;box-shadow:0 5px 18px #0004}.brand span{font-size:10px;font-weight:700;letter-spacing:2px;color:var(--mint)}
+h1{font-size:21px;letter-spacing:-.6px;margin:2px 0 0;font-weight:650}
+.pill{font-size:11px;white-space:nowrap;padding:7px 10px;border-radius:20px;color:var(--mint);border:1px solid #a1e8d22c;background:#a1e8d214}
+.hero{position:relative;overflow:hidden;min-height:195px;border-radius:23px;border:1px solid #ebcc9534;padding:21px;background:linear-gradient(135deg,#273a45,#122332 68%);display:flex;align-items:center;gap:10px}
+.hero-copy{flex:1;z-index:1;min-width:0}.eyebrow{font-size:10px;color:var(--gold);letter-spacing:1.4px;font-weight:650}
+h2{font-size:20px;font-weight:650;letter-spacing:-.35px;margin:0 0 9px}.hero h2{font-size:27px;margin:10px 0 8px;line-height:1.04}
+p{font-size:14px;line-height:1.48;color:var(--muted);margin:0 0 12px}.hero p{margin:0;font-size:12px;max-width:215px}
+.orb{flex:none;position:relative;width:110px;height:110px;border:1px solid #a1e8d25c;border-radius:50%;display:flex;align-items:center;justify-content:center;gap:4px;background:radial-gradient(circle,#83e5cc20 0%,transparent 70%)}
+.orb:before,.orb:after{content:"";position:absolute;border:1px solid #a1e8d235;border-radius:50%;inset:-12px}.orb:after{inset:13px;border-color:#ebcc9540}
+.orb span{height:24px;width:4px;border-radius:4px;background:var(--mint)}.orb span:nth-child(2),.orb span:nth-child(4){height:42px;background:var(--gold)}.orb span:nth-child(3){height:60px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 18px}
+.metrics article{padding:13px 10px;border:1px solid var(--line);border-radius:14px;background:#162433d9;min-width:0}
+.metrics p{font-size:10px;margin:0 0 9px;white-space:nowrap}.metrics strong{font-size:clamp(13px,4.3vw,21px);overflow-wrap:anywhere;letter-spacing:-.4px;color:#f2f5f8;font-variant-numeric:tabular-nums}
+.card{background:linear-gradient(145deg,#182635,#101b28);border:1px solid var(--line);border-radius:19px;padding:19px;margin-top:13px}
+label{display:block;font-size:12px;color:var(--muted);margin:16px 0 7px}
+input{display:block;width:100%;background:#0c1723;border:1px solid #ffffff24;border-radius:10px;padding:14px;color:white;font-size:16px;letter-spacing:-.4px}
+button{font:inherit;cursor:pointer;width:100%;border-radius:10px;padding:13px 10px;border:1px solid #a1e8d23e;background:#213c3f;color:var(--mint);font-weight:650;font-size:13px}
+button:disabled{opacity:.4;cursor:default}.primary{background:var(--mint);color:#0f2829;border:0;margin-top:10px}
+.feedback{font-size:12px;margin:10px 0 0;color:var(--gold);overflow-wrap:anywhere}
+#export{margin-top:18px;border-top:1px solid var(--line);padding-top:17px}#export p{font-size:13px}
+.actions{display:flex;gap:8px}.actions button{flex:1;font-size:12px}
+.quiet{background:transparent;border:0;text-align:left;padding:11px 0 4px;color:var(--mint)}
+small{font-size:11px;line-height:1.5;display:block;color:#b9abb2;margin-top:10px}
+.privacy p{font-size:12px;margin:0}footer{font-size:11px;text-align:center;color:var(--muted);margin:22px 0 0}
+[hidden]{display:none!important}button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:360px){.shell{padding-left:13px;padding-right:13px}.hero{padding:15px}.hero h2{font-size:23px}.orb{width:88px;height:88px}.mast{gap:7px}}
